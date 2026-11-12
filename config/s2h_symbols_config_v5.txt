@@ -1,0 +1,19 @@
+# S2H 音素設定檔 v4   (# 開頭是註解; 時長單位=幀, 1 幀 = 20 ms)
+# v4: w 介音 1 幀; 別名符號 74-79 (n_s m_s ng_s); 
+# v5:將擦音全列全域無聲清單
+
+# --- 全域無聲清單: 這些音素涵蓋的幀, 餵給 S2H 的 F0 一律設為 0 (聲碼器仍收到原本 F0) ---
+unvoiced f s ɕ ʂ ç ɸ x h ts tsʰ tɕ tɕʰ ʈʂ ʈʂʰ
+unvoiced pʰ tʰ kʰ k g ʔ
+unvoiced p t b d ʃ θ tʃ
+unvoiced dz dʑ ɖʐ dʒ v z ɕ ʑ ʐ ʒ
+
+# --- 全域時長 ---
+duration f=4 s=5 ɕ=5 ʂ=6 ç=4 ɸ=4 x=4 h=4 ts=5 tsʰ=5 tɕ=5 tɕʰ=5 ʈʂ=4 ʈʂʰ=5
+duration j=2 w=1 ʔ=3
+duration dz=4 dʑ=4 ɖʐ=4 dʒ=4 v=3 z=4 ɕ=4 ʑ=4 ʐ=4 ʒ=4
+
+# --- 別名符號 (f0=voiced 表示即使 base 在無聲清單裡也保留 F0) ---
+slot n_s  id=74 base=n f0=voiced frames=3
+slot m_s  id=75 base=m f0=voiced frames=3
+slot ng_s id=76 base=ɴ f0=voiced frames=4
