@@ -1,0 +1,723 @@
+# dsdict-zh-yue (S2H 聲庫用) 修改自RiaDiffSinger所帶字典文件
+
+entries:
+  - {grapheme: "aa", phonemes: [a]}
+  - {grapheme: "aai", phonemes: [a, i]}
+  - {grapheme: "aak", phonemes: [a, g]}
+  - {grapheme: "aam", phonemes: [a, m_s]}
+  - {grapheme: "aan", phonemes: [a, n_s]}
+  - {grapheme: "aang", phonemes: [a, ng_s]}
+  - {grapheme: "aap", phonemes: [a, b]}
+  - {grapheme: "aat", phonemes: [a, d]}
+  - {grapheme: "aau", phonemes: [a, u]}
+  - {grapheme: "ai", phonemes: [a, i]}
+  - {grapheme: "ak", phonemes: [a, g]}
+  - {grapheme: "am", phonemes: [a, m_s]}
+  - {grapheme: "ang", phonemes: [a, ng_s]}
+  - {grapheme: "ap", phonemes: [a, b]}
+  - {grapheme: "au", phonemes: [a, u]}
+  - {grapheme: "baa", phonemes: [p, a]}
+  - {grapheme: "baai", phonemes: [p, a, i]}
+  - {grapheme: "baak", phonemes: [p, a, g]}
+  - {grapheme: "baan", phonemes: [p, a, n_s]}
+  - {grapheme: "baang", phonemes: [p, a, ng_s]}
+  - {grapheme: "baat", phonemes: [p, a, d]}
+  - {grapheme: "baau", phonemes: [p, a, u]}
+  - {grapheme: "bai", phonemes: [p, a, i]}
+  - {grapheme: "bak", phonemes: [p, a, g]}
+  - {grapheme: "bam", phonemes: [p, a, m_s]}
+  - {grapheme: "ban", phonemes: [p, a, n_s]}
+  - {grapheme: "bang", phonemes: [p, a, ng_s]}
+  - {grapheme: "bat", phonemes: [p, a, d]}
+  - {grapheme: "bau", phonemes: [p, a, u]}
+  - {grapheme: "be", phonemes: [p, ɛ]}
+  - {grapheme: "bei", phonemes: [p, e, i]}
+  - {grapheme: "bek", phonemes: [p, ɛ, g]}
+  - {grapheme: "beng", phonemes: [p, ɛ, ng_s]}
+  - {grapheme: "bi", phonemes: [p, i]}
+  - {grapheme: "bik", phonemes: [p, i, g]}
+  - {grapheme: "bin", phonemes: [p, i, n_s]}
+  - {grapheme: "bing", phonemes: [p, i, ng_s]}
+  - {grapheme: "bit", phonemes: [p, i, d]}
+  - {grapheme: "biu", phonemes: [p, i, u]}
+  - {grapheme: "bo", phonemes: [p, o]}
+  - {grapheme: "bok", phonemes: [p, o, g]}
+  - {grapheme: "bong", phonemes: [p, o, ng_s]}
+  - {grapheme: "bou", phonemes: [p, o, u]}
+  - {grapheme: "bui", phonemes: [p, u, i]}
+  - {grapheme: "buk", phonemes: [p, u, g]}
+  - {grapheme: "bun", phonemes: [p, u, n_s]}
+  - {grapheme: "bung", phonemes: [p, u, ng_s]}
+  - {grapheme: "but", phonemes: [p, u, d]}
+  - {grapheme: "caa", phonemes: [tsʰ, a]}
+  - {grapheme: "caai", phonemes: [tsʰ, a, i]}
+  - {grapheme: "caam", phonemes: [tsʰ, a, m_s]}
+  - {grapheme: "caan", phonemes: [tsʰ, a, n_s]}
+  - {grapheme: "caang", phonemes: [tsʰ, a, ng_s]}
+  - {grapheme: "caak", phonemes: [tsʰ, a, g]}
+  - {grapheme: "caap", phonemes: [tsʰ, a, b]}
+  - {grapheme: "caat", phonemes: [tsʰ, a, d]}
+  - {grapheme: "caau", phonemes: [tsʰ, a, u]}
+  - {grapheme: "cai", phonemes: [tsʰ, a, i]}
+  - {grapheme: "cak", phonemes: [tsʰ, a, g]}
+  - {grapheme: "cam", phonemes: [tsʰ, a, m_s]}
+  - {grapheme: "can", phonemes: [tsʰ, a, n_s]}
+  - {grapheme: "cang", phonemes: [tsʰ, a, ng_s]}
+  - {grapheme: "cap", phonemes: [tsʰ, a, b]}
+  - {grapheme: "cat", phonemes: [tsʰ, a, d]}
+  - {grapheme: "cau", phonemes: [tsʰ, a, u]}
+  - {grapheme: "ce", phonemes: [tsʰ, ɛ]}
+  - {grapheme: "cek", phonemes: [tsʰ, ɛ, g]}
+  - {grapheme: "ceng", phonemes: [tsʰ, ɛ, ng_s]}
+  - {grapheme: "ceoi", phonemes: [tsʰ, ə, i]}
+  - {grapheme: "ceon", phonemes: [tsʰ, ə, n_s]}
+  - {grapheme: "ceot", phonemes: [tsʰ, ə, d]}
+  - {grapheme: "ci", phonemes: [tsʰ, i]}
+  - {grapheme: "cik", phonemes: [tsʰ, i, g]}
+  - {grapheme: "cim", phonemes: [tsʰ, i, m_s]}
+  - {grapheme: "cin", phonemes: [tsʰ, i, n_s]}
+  - {grapheme: "cing", phonemes: [tsʰ, i, ng_s]}
+  - {grapheme: "cip", phonemes: [tsʰ, i, b]}
+  - {grapheme: "cit", phonemes: [tsʰ, i, d]}
+  - {grapheme: "ciu", phonemes: [tsʰ, i, u]}
+  - {grapheme: "co", phonemes: [tsʰ, o]}
+  - {grapheme: "coek", phonemes: [tsʰ, ɛ, g]}
+  - {grapheme: "coeng", phonemes: [tsʰ, ɛ, ng_s]}
+  - {grapheme: "coi", phonemes: [tsʰ, o, i]}
+  - {grapheme: "cok", phonemes: [tsʰ, o, g]}
+  - {grapheme: "cong", phonemes: [tsʰ, o, ng_s]}
+  - {grapheme: "cou", phonemes: [tsʰ, o, u]}
+  - {grapheme: "cuk", phonemes: [tsʰ, u, g]}
+  - {grapheme: "cun", phonemes: [tsʰ, u, n_s]}
+  - {grapheme: "cung", phonemes: [tsʰ, u, ng_s]}
+  - {grapheme: "cyu", phonemes: [tsʰ, y]}
+  - {grapheme: "cyun", phonemes: [tsʰ, y, n_s]}
+  - {grapheme: "cyut", phonemes: [tsʰ, y, d]}
+  - {grapheme: "daa", phonemes: [t, a]}
+  - {grapheme: "daai", phonemes: [t, a, i]}
+  - {grapheme: "daak", phonemes: [t, a, g]}
+  - {grapheme: "daam", phonemes: [t, a, m_s]}
+  - {grapheme: "daan", phonemes: [t, a, n_s]}
+  - {grapheme: "daap", phonemes: [t, a, b]}
+  - {grapheme: "daat", phonemes: [t, a, d]}
+  - {grapheme: "dai", phonemes: [t, a, i]}
+  - {grapheme: "dak", phonemes: [t, a, g]}
+  - {grapheme: "dang", phonemes: [t, a, ng_s]}
+  - {grapheme: "dap", phonemes: [t, a, b]}
+  - {grapheme: "dat", phonemes: [t, a, d]}
+  - {grapheme: "dau", phonemes: [t, a, u]}
+  - {grapheme: "de", phonemes: [t, ɛ]}
+  - {grapheme: "dei", phonemes: [t, e, i]}
+  - {grapheme: "dek", phonemes: [t, ɛ, g]}
+  - {grapheme: "deng", phonemes: [t, ɛ, ng_s]}
+  - {grapheme: "deoi", phonemes: [t, ə, i]}
+  - {grapheme: "deon", phonemes: [t, ə, n_s]}
+  - {grapheme: "deot", phonemes: [t, ə, d]}
+  - {grapheme: "deu", phonemes: [t, ɛ, u]}
+  - {grapheme: "di", phonemes: [t, i]}
+  - {grapheme: "dik", phonemes: [t, i, g]}
+  - {grapheme: "dim", phonemes: [t, i, m_s]}
+  - {grapheme: "din", phonemes: [t, i, n_s]}
+  - {grapheme: "ding", phonemes: [t, i, ng_s]}
+  - {grapheme: "dip", phonemes: [t, i, b]}
+  - {grapheme: "dit", phonemes: [t, i, d]}
+  - {grapheme: "diu", phonemes: [t, i, u]}
+  - {grapheme: "do", phonemes: [t, o]}
+  - {grapheme: "doe", phonemes: [t, ɛ]}
+  - {grapheme: "doek", phonemes: [t, ɛ, g]}
+  - {grapheme: "doi", phonemes: [t, o, i]}
+  - {grapheme: "dok", phonemes: [t, o, g]}
+  - {grapheme: "dong", phonemes: [t, o, ng_s]}
+  - {grapheme: "dou", phonemes: [t, o, u]}
+  - {grapheme: "duk", phonemes: [t, u, g]}
+  - {grapheme: "dung", phonemes: [t, u, ng_s]}
+  - {grapheme: "dyun", phonemes: [t, y, n_s]}
+  - {grapheme: "dyut", phonemes: [t, y, d]}
+  - {grapheme: "e", phonemes: [ɛ]}
+  - {grapheme: "ei", phonemes: [e, i]}
+  - {grapheme: "faa", phonemes: [f, a]}
+  - {grapheme: "faai", phonemes: [f, a, i]}
+  - {grapheme: "faak", phonemes: [f, a, g]}
+  - {grapheme: "faan", phonemes: [f, a, n_s]}
+  - {grapheme: "faat", phonemes: [f, a, d]}
+  - {grapheme: "fai", phonemes: [f, a, i]}
+  - {grapheme: "fan", phonemes: [f, a, n_s]}
+  - {grapheme: "fang", phonemes: [f, a, ng_s]}
+  - {grapheme: "fat", phonemes: [f, a, d]}
+  - {grapheme: "fau", phonemes: [f, a, u]}
+  - {grapheme: "fe", phonemes: [f, ɛ]}
+  - {grapheme: "fei", phonemes: [f, e, i]}
+  - {grapheme: "fiu", phonemes: [f, i, u]}
+  - {grapheme: "fo", phonemes: [f, o]}
+  - {grapheme: "fok", phonemes: [f, o, g]}
+  - {grapheme: "fong", phonemes: [f, o, ng_s]}
+  - {grapheme: "fu", phonemes: [f, u]}
+  - {grapheme: "fui", phonemes: [f, u, i]}
+  - {grapheme: "fuk", phonemes: [f, u, g]}
+  - {grapheme: "fun", phonemes: [f, u, n_s]}
+  - {grapheme: "fung", phonemes: [f, u, ng_s]}
+  - {grapheme: "fut", phonemes: [f, u, d]}
+  - {grapheme: "gaa", phonemes: [k, a]}
+  - {grapheme: "gaai", phonemes: [k, a, i]}
+  - {grapheme: "gaak", phonemes: [k, a, g]}
+  - {grapheme: "gaam", phonemes: [k, a, m_s]}
+  - {grapheme: "gaan", phonemes: [k, a, n_s]}
+  - {grapheme: "gaang", phonemes: [k, a, ng_s]}
+  - {grapheme: "gaap", phonemes: [k, a, b]}
+  - {grapheme: "gaat", phonemes: [k, a, d]}
+  - {grapheme: "gaau", phonemes: [k, a, u]}
+  - {grapheme: "gai", phonemes: [k, a, i]}
+  - {grapheme: "gam", phonemes: [k, a, m_s]}
+  - {grapheme: "gan", phonemes: [k, a, n_s]}
+  - {grapheme: "gang", phonemes: [k, a, ng_s]}
+  - {grapheme: "gap", phonemes: [k, a, b]}
+  - {grapheme: "gat", phonemes: [k, a, d]}
+  - {grapheme: "gau", phonemes: [k, a, u]}
+  - {grapheme: "ge", phonemes: [k, ɛ]}
+  - {grapheme: "gei", phonemes: [k, e, i]}
+  - {grapheme: "geng", phonemes: [k, ɛ, ng_s]}
+  - {grapheme: "geoi", phonemes: [k, ə, i]}
+  - {grapheme: "gep", phonemes: [k, ɛ, b]}
+  - {grapheme: "gik", phonemes: [k, i, g]}
+  - {grapheme: "gim", phonemes: [k, i, m_s]}
+  - {grapheme: "gin", phonemes: [k, i, n_s]}
+  - {grapheme: "ging", phonemes: [k, i, ng_s]}
+  - {grapheme: "gip", phonemes: [k, i, b]}
+  - {grapheme: "git", phonemes: [k, i, d]}
+  - {grapheme: "giu", phonemes: [k, i, u]}
+  - {grapheme: "go", phonemes: [k, o]}
+  - {grapheme: "goe", phonemes: [k, ɛ]}
+  - {grapheme: "goek", phonemes: [k, ɛ, g]}
+  - {grapheme: "goeng", phonemes: [k, ɛ, ng_s]}
+  - {grapheme: "goi", phonemes: [k, o, i]}
+  - {grapheme: "gok", phonemes: [k, o, g]}
+  - {grapheme: "gon", phonemes: [k, o, n_s]}
+  - {grapheme: "gong", phonemes: [k, o, ng_s]}
+  - {grapheme: "got", phonemes: [k, o, d]}
+  - {grapheme: "gou", phonemes: [k, o, u]}
+  - {grapheme: "gu", phonemes: [k, u]}
+  - {grapheme: "gui", phonemes: [k, u, i]}
+  - {grapheme: "guk", phonemes: [k, u, g]}
+  - {grapheme: "gun", phonemes: [k, u, n_s]}
+  - {grapheme: "gung", phonemes: [k, u, ng_s]}
+  - {grapheme: "gwaa", phonemes: [k, w, a]}
+  - {grapheme: "gwaai", phonemes: [k, w, a, i]}
+  - {grapheme: "gwaak", phonemes: [k, w, a, g]}
+  - {grapheme: "gwaan", phonemes: [k, w, a, n_s]}
+  - {grapheme: "gwaang", phonemes: [k, w, a, ng_s]}
+  - {grapheme: "gwaat", phonemes: [k, w, a, d]}
+  - {grapheme: "gwai", phonemes: [k, w, a, i]}
+  - {grapheme: "gwan", phonemes: [k, w, a, n_s]}
+  - {grapheme: "gwang", phonemes: [k, w, a, ng_s]}
+  - {grapheme: "gwat", phonemes: [k, w, a, d]}
+  - {grapheme: "gwik", phonemes: [k, w, i, g]}
+  - {grapheme: "gwing", phonemes: [k, w, i, ng_s]}
+  - {grapheme: "gwo", phonemes: [k, w, o]}
+  - {grapheme: "gwok", phonemes: [k, w, o, g]}
+  - {grapheme: "gwong", phonemes: [k, w, o, ng_s]}
+  - {grapheme: "gyun", phonemes: [k, y, n_s]}
+  - {grapheme: "gyut", phonemes: [k, y, d]}
+  - {grapheme: "haa", phonemes: [h, a]}
+  - {grapheme: "haai", phonemes: [h, a, i]}
+  - {grapheme: "haak", phonemes: [h, a, g]}
+  - {grapheme: "haam", phonemes: [h, a, m_s]}
+  - {grapheme: "haan", phonemes: [h, a, n_s]}
+  - {grapheme: "haang", phonemes: [h, a, ng_s]}
+  - {grapheme: "haap", phonemes: [h, a, b]}
+  - {grapheme: "haau", phonemes: [h, a, u]}
+  - {grapheme: "hai", phonemes: [h, a, i]}
+  - {grapheme: "hak", phonemes: [h, a, g]}
+  - {grapheme: "ham", phonemes: [h, a, m_s]}
+  - {grapheme: "han", phonemes: [h, a, n_s]}
+  - {grapheme: "hang", phonemes: [h, a, ng_s]}
+  - {grapheme: "hap", phonemes: [h, a, b]}
+  - {grapheme: "hat", phonemes: [h, a, d]}
+  - {grapheme: "hau", phonemes: [h, a, u]}
+  - {grapheme: "hei", phonemes: [h, e, i]}
+  - {grapheme: "hek", phonemes: [h, ɛ, g]}
+  - {grapheme: "heng", phonemes: [h, ɛ, ng_s]}
+  - {grapheme: "heoi", phonemes: [h, ə, i]}
+  - {grapheme: "hik", phonemes: [h, i, g]}
+  - {grapheme: "him", phonemes: [h, i, m_s]}
+  - {grapheme: "hin", phonemes: [h, i, n_s]}
+  - {grapheme: "hing", phonemes: [h, i, ng_s]}
+  - {grapheme: "hip", phonemes: [h, i, b]}
+  - {grapheme: "hit", phonemes: [h, i, d]}
+  - {grapheme: "hiu", phonemes: [h, i, u]}
+  - {grapheme: "ho", phonemes: [h, o]}
+  - {grapheme: "hoe", phonemes: [h, ɛ]}
+  - {grapheme: "hoeng", phonemes: [h, ɛ, ng_s]}
+  - {grapheme: "hoi", phonemes: [h, o, i]}
+  - {grapheme: "hok", phonemes: [h, o, g]}
+  - {grapheme: "hon", phonemes: [h, o, n_s]}
+  - {grapheme: "hong", phonemes: [h, o, ng_s]}
+  - {grapheme: "hot", phonemes: [h, o, d]}
+  - {grapheme: "hou", phonemes: [h, o, u]}
+  - {grapheme: "huk", phonemes: [h, u, g]}
+  - {grapheme: "hung", phonemes: [h, u, ng_s]}
+  - {grapheme: "hyun", phonemes: [h, y, n_s]}
+  - {grapheme: "hyut", phonemes: [h, y, d]}
+  - {grapheme: "jaa", phonemes: [j, a]}
+  - {grapheme: "jaai", phonemes: [j, a, i]}
+  - {grapheme: "jaak", phonemes: [j, a, g]}
+  - {grapheme: "jai", phonemes: [j, a, i]}
+  - {grapheme: "jam", phonemes: [j, a, m_s]}
+  - {grapheme: "jan", phonemes: [j, a, n_s]}
+  - {grapheme: "jap", phonemes: [j, a, b]}
+  - {grapheme: "jat", phonemes: [j, a, d]}
+  - {grapheme: "jau", phonemes: [j, a, u]}
+  - {grapheme: "je", phonemes: [j, ɛ]}
+  - {grapheme: "jeng", phonemes: [j, ɛ, ng_s]}
+  - {grapheme: "jeoi", phonemes: [j, ə, i]}
+  - {grapheme: "jeon", phonemes: [j, ə, n_s]}
+  - {grapheme: "ji", phonemes: [j, i]}
+  - {grapheme: "jik", phonemes: [j, i, g]}
+  - {grapheme: "jim", phonemes: [j, i, m_s]}
+  - {grapheme: "jin", phonemes: [j, i, n_s]}
+  - {grapheme: "jing", phonemes: [j, i, ng_s]}
+  - {grapheme: "jip", phonemes: [j, i, b]}
+  - {grapheme: "jit", phonemes: [j, i, d]}
+  - {grapheme: "jiu", phonemes: [j, i, u]}
+  - {grapheme: "jo", phonemes: [j, o]}
+  - {grapheme: "joek", phonemes: [j, ɛ, g]}
+  - {grapheme: "joeng", phonemes: [j, ɛ, ng_s]}
+  - {grapheme: "jou", phonemes: [j, o, u]}
+  - {grapheme: "juk", phonemes: [j, u, g]}
+  - {grapheme: "jung", phonemes: [j, u, ng_s]}
+  - {grapheme: "jyu", phonemes: [j, y]}
+  - {grapheme: "jyun", phonemes: [j, y, n_s]}
+  - {grapheme: "jyut", phonemes: [j, y, d]}
+  - {grapheme: "kaa", phonemes: [kʰ, a]}
+  - {grapheme: "kaai", phonemes: [kʰ, a, i]}
+  - {grapheme: "kaat", phonemes: [kʰ, a, d]}
+  - {grapheme: "kaau", phonemes: [kʰ, a, u]}
+  - {grapheme: "kai", phonemes: [kʰ, a, i]}
+  - {grapheme: "kam", phonemes: [kʰ, a, m_s]}
+  - {grapheme: "kan", phonemes: [kʰ, a, n_s]}
+  - {grapheme: "kang", phonemes: [kʰ, a, ng_s]}
+  - {grapheme: "kap", phonemes: [kʰ, a, b]}
+  - {grapheme: "kat", phonemes: [kʰ, a, d]}
+  - {grapheme: "kau", phonemes: [kʰ, a, u]}
+  - {grapheme: "ke", phonemes: [kʰ, ɛ]}
+  - {grapheme: "kei", phonemes: [kʰ, e, i]}
+  - {grapheme: "kek", phonemes: [kʰ, ɛ, g]}
+  - {grapheme: "keoi", phonemes: [kʰ, ə, i]}
+  - {grapheme: "kik", phonemes: [kʰ, i, g]}
+  - {grapheme: "kim", phonemes: [kʰ, i, m_s]}
+  - {grapheme: "kin", phonemes: [kʰ, i, n_s]}
+  - {grapheme: "king", phonemes: [kʰ, i, ng_s]}
+  - {grapheme: "kit", phonemes: [kʰ, i, d]}
+  - {grapheme: "kiu", phonemes: [kʰ, i, u]}
+  - {grapheme: "ko", phonemes: [kʰ, o]}
+  - {grapheme: "koe", phonemes: [kʰ, ɛ]}
+  - {grapheme: "koek", phonemes: [kʰ, ɛ, g]}
+  - {grapheme: "koeng", phonemes: [kʰ, ɛ, ng_s]}
+  - {grapheme: "koi", phonemes: [kʰ, o, i]}
+  - {grapheme: "kok", phonemes: [kʰ, o, g]}
+  - {grapheme: "kong", phonemes: [kʰ, o, ng_s]}
+  - {grapheme: "ku", phonemes: [kʰ, u]}
+  - {grapheme: "kui", phonemes: [kʰ, u, i]}
+  - {grapheme: "kuk", phonemes: [kʰ, u, g]}
+  - {grapheme: "kung", phonemes: [kʰ, u, ng_s]}
+  - {grapheme: "kut", phonemes: [kʰ, u, d]}
+  - {grapheme: "kwaa", phonemes: [kʰ, w, a]}
+  - {grapheme: "kwaai", phonemes: [kʰ, w, a, i]}
+  - {grapheme: "kwaang", phonemes: [kʰ, w, a, ng_s]}
+  - {grapheme: "kwai", phonemes: [kʰ, w, a, i]}
+  - {grapheme: "kwan", phonemes: [kʰ, w, a, n_s]}
+  - {grapheme: "kwik", phonemes: [kʰ, w, i, g]}
+  - {grapheme: "kwok", phonemes: [kʰ, w, o, g]}
+  - {grapheme: "kwong", phonemes: [kʰ, w, o, ng_s]}
+  - {grapheme: "kyun", phonemes: [kʰ, y, n_s]}
+  - {grapheme: "kyut", phonemes: [kʰ, y, d]}
+  - {grapheme: "laa", phonemes: [l, a]}
+  - {grapheme: "laai", phonemes: [l, a, i]}
+  - {grapheme: "laak", phonemes: [l, a, g]}
+  - {grapheme: "laam", phonemes: [l, a, m_s]}
+  - {grapheme: "laan", phonemes: [l, a, n_s]}
+  - {grapheme: "laang", phonemes: [l, a, ng_s]}
+  - {grapheme: "laap", phonemes: [l, a, b]}
+  - {grapheme: "laat", phonemes: [l, a, d]}
+  - {grapheme: "laau", phonemes: [l, a, u]}
+  - {grapheme: "lai", phonemes: [l, a, i]}
+  - {grapheme: "lak", phonemes: [l, a, g]}
+  - {grapheme: "lam", phonemes: [l, a, m_s]}
+  - {grapheme: "lang", phonemes: [l, a, ng_s]}
+  - {grapheme: "lap", phonemes: [l, a, b]}
+  - {grapheme: "lat", phonemes: [l, a, d]}
+  - {grapheme: "lau", phonemes: [l, a, u]}
+  - {grapheme: "le", phonemes: [l, ɛ]}
+  - {grapheme: "lei", phonemes: [l, e, i]}
+  - {grapheme: "lek", phonemes: [l, ɛ, g]}
+  - {grapheme: "lem", phonemes: [l, ɛ, m_s]}
+  - {grapheme: "leng", phonemes: [l, ɛ, ng_s]}
+  - {grapheme: "leoi", phonemes: [l, ə, i]}
+  - {grapheme: "leon", phonemes: [l, ə, n_s]}
+  - {grapheme: "leot", phonemes: [l, ə, d]}
+  - {grapheme: "li", phonemes: [l, i]}
+  - {grapheme: "lik", phonemes: [l, i, g]}
+  - {grapheme: "lim", phonemes: [l, i, m_s]}
+  - {grapheme: "lin", phonemes: [l, i, n_s]}
+  - {grapheme: "ling", phonemes: [l, i, ng_s]}
+  - {grapheme: "lip", phonemes: [l, i, b]}
+  - {grapheme: "lit", phonemes: [l, i, d]}
+  - {grapheme: "liu", phonemes: [l, i, u]}
+  - {grapheme: "lo", phonemes: [l, o]}
+  - {grapheme: "loek", phonemes: [l, ɛ, g]}
+  - {grapheme: "loeng", phonemes: [l, ɛ, ng_s]}
+  - {grapheme: "loi", phonemes: [l, o, i]}
+  - {grapheme: "lok", phonemes: [l, o, g]}
+  - {grapheme: "long", phonemes: [l, o, ng_s]}
+  - {grapheme: "lou", phonemes: [l, o, u]}
+  - {grapheme: "luk", phonemes: [l, u, g]}
+  - {grapheme: "lung", phonemes: [l, u, ng_s]}
+  - {grapheme: "lyun", phonemes: [l, y, n_s]}
+  - {grapheme: "lyut", phonemes: [l, y, d]}
+  - {grapheme: "m", phonemes: [m]}
+  - {grapheme: "maa", phonemes: [m, a]}
+  - {grapheme: "maai", phonemes: [m, a, i]}
+  - {grapheme: "maak", phonemes: [m, a, g]}
+  - {grapheme: "maan", phonemes: [m, a, n_s]}
+  - {grapheme: "maang", phonemes: [m, a, ng_s]}
+  - {grapheme: "maat", phonemes: [m, a, d]}
+  - {grapheme: "maau", phonemes: [m, a, u]}
+  - {grapheme: "mai", phonemes: [m, a, i]}
+  - {grapheme: "mak", phonemes: [m, a, g]}
+  - {grapheme: "mam", phonemes: [m, a, m_s]}
+  - {grapheme: "man", phonemes: [m, a, n_s]}
+  - {grapheme: "mang", phonemes: [m, a, ng_s]}
+  - {grapheme: "mat", phonemes: [m, a, d]}
+  - {grapheme: "mau", phonemes: [m, a, u]}
+  - {grapheme: "me", phonemes: [m, ɛ]}
+  - {grapheme: "mei", phonemes: [m, e, i]}
+  - {grapheme: "meng", phonemes: [m, ɛ, ng_s]}
+  - {grapheme: "mi", phonemes: [m, i]}
+  - {grapheme: "mik", phonemes: [m, i, g]}
+  - {grapheme: "min", phonemes: [m, i, n_s]}
+  - {grapheme: "ming", phonemes: [m, i, ng_s]}
+  - {grapheme: "mit", phonemes: [m, i, d]}
+  - {grapheme: "miu", phonemes: [m, i, u]}
+  - {grapheme: "mo", phonemes: [m, o]}
+  - {grapheme: "mok", phonemes: [m, o, g]}
+  - {grapheme: "mong", phonemes: [m, o, ng_s]}
+  - {grapheme: "mou", phonemes: [m, o, u]}
+  - {grapheme: "mui", phonemes: [m, u, i]}
+  - {grapheme: "muk", phonemes: [m, u, g]}
+  - {grapheme: "mun", phonemes: [m, u, n_s]}
+  - {grapheme: "mung", phonemes: [m, u, ng_s]}
+  - {grapheme: "mut", phonemes: [m, u, d]}
+  - {grapheme: "naa", phonemes: [n, a]}
+  - {grapheme: "naai", phonemes: [n, a, i]}
+  - {grapheme: "naam", phonemes: [n, a, m_s]}
+  - {grapheme: "naan", phonemes: [n, a, n_s]}
+  - {grapheme: "naap", phonemes: [n, a, b]}
+  - {grapheme: "naat", phonemes: [n, a, d]}
+  - {grapheme: "naau", phonemes: [n, a, u]}
+  - {grapheme: "nai", phonemes: [n, a, i]}
+  - {grapheme: "nak", phonemes: [n, a, g]}
+  - {grapheme: "nam", phonemes: [n, a, m_s]}
+  - {grapheme: "nan", phonemes: [n, a, n_s]}
+  - {grapheme: "nang", phonemes: [n, a, ng_s]}
+  - {grapheme: "nap", phonemes: [n, a, b]}
+  - {grapheme: "nat", phonemes: [n, a, d]}
+  - {grapheme: "nau", phonemes: [n, a, u]}
+  - {grapheme: "ne", phonemes: [n, ɛ]}
+  - {grapheme: "nei", phonemes: [n, e, i]}
+  - {grapheme: "neoi", phonemes: [n, ə, i]}
+  - {grapheme: "neot", phonemes: [n, ə, d]}
+  - {grapheme: "ng", phonemes: [ŋ]}
+  - {grapheme: "ngaa", phonemes: [ŋ, a]}
+  - {grapheme: "ngaai", phonemes: [ŋ, a, i]}
+  - {grapheme: "ngaak", phonemes: [ŋ, a, g]}
+  - {grapheme: "ngaam", phonemes: [ŋ, a, m_s]}
+  - {grapheme: "ngaan", phonemes: [ŋ, a, n_s]}
+  - {grapheme: "ngaang", phonemes: [ŋ, a, ng_s]}
+  - {grapheme: "ngaap", phonemes: [ŋ, a, b]}
+  - {grapheme: "ngaat", phonemes: [ŋ, a, d]}
+  - {grapheme: "ngaau", phonemes: [ŋ, a, u]}
+  - {grapheme: "ngai", phonemes: [ŋ, a, i]}
+  - {grapheme: "ngak", phonemes: [ŋ, a, g]}
+  - {grapheme: "ngam", phonemes: [ŋ, a, m_s]}
+  - {grapheme: "ngan", phonemes: [ŋ, a, n_s]}
+  - {grapheme: "ngang", phonemes: [ŋ, a, ng_s]}
+  - {grapheme: "ngap", phonemes: [ŋ, a, b]}
+  - {grapheme: "ngat", phonemes: [ŋ, a, d]}
+  - {grapheme: "ngau", phonemes: [ŋ, a, u]}
+  - {grapheme: "ngit", phonemes: [ŋ, i, d]}
+  - {grapheme: "ngo", phonemes: [ŋ, o]}
+  - {grapheme: "ngoi", phonemes: [ŋ, o, i]}
+  - {grapheme: "ngok", phonemes: [ŋ, o, g]}
+  - {grapheme: "ngon", phonemes: [ŋ, o, n_s]}
+  - {grapheme: "ngong", phonemes: [ŋ, o, ng_s]}
+  - {grapheme: "ngou", phonemes: [ŋ, o, u]}
+  - {grapheme: "nguk", phonemes: [ŋ, u, g]}
+  - {grapheme: "ngung", phonemes: [ŋ, u, ng_s]}
+  - {grapheme: "n", phonemes: [n]}
+  - {grapheme: "ni", phonemes: [n, i]}
+  - {grapheme: "nik", phonemes: [n, i, g]}
+  - {grapheme: "nim", phonemes: [n, i, m_s]}
+  - {grapheme: "nin", phonemes: [n, i, n_s]}
+  - {grapheme: "ning", phonemes: [n, i, ng_s]}
+  - {grapheme: "nip", phonemes: [n, i, b]}
+  - {grapheme: "niu", phonemes: [n, i, u]}
+  - {grapheme: "no", phonemes: [n, o]}
+  - {grapheme: "noeng", phonemes: [n, ɛ, ng_s]}
+  - {grapheme: "noi", phonemes: [n, o, i]}
+  - {grapheme: "nok", phonemes: [n, o, g]}
+  - {grapheme: "nong", phonemes: [n, o, ng_s]}
+  - {grapheme: "nou", phonemes: [n, o, u]}
+  - {grapheme: "nuk", phonemes: [n, u, g]}
+  - {grapheme: "nung", phonemes: [n, u, ng_s]}
+  - {grapheme: "nyun", phonemes: [n, y, n_s]}
+  - {grapheme: "o", phonemes: [o]}
+  - {grapheme: "oi", phonemes: [o, i]}
+  - {grapheme: "ok", phonemes: [o, g]}
+  - {grapheme: "on", phonemes: [o, n_s]}
+  - {grapheme: "ong", phonemes: [o, ng_s]}
+  - {grapheme: "ou", phonemes: [o, u]}
+  - {grapheme: "paa", phonemes: [pʰ, a]}
+  - {grapheme: "paai", phonemes: [pʰ, a, i]}
+  - {grapheme: "paak", phonemes: [pʰ, a, g]}
+  - {grapheme: "paan", phonemes: [pʰ, a, n_s]}
+  - {grapheme: "paang", phonemes: [pʰ, a, ng_s]}
+  - {grapheme: "paat", phonemes: [pʰ, a, d]}
+  - {grapheme: "paau", phonemes: [pʰ, a, u]}
+  - {grapheme: "pai", phonemes: [pʰ, a, i]}
+  - {grapheme: "pan", phonemes: [pʰ, a, n_s]}
+  - {grapheme: "pang", phonemes: [pʰ, a, ng_s]}
+  - {grapheme: "pat", phonemes: [pʰ, a, d]}
+  - {grapheme: "pau", phonemes: [pʰ, a, u]}
+  - {grapheme: "pei", phonemes: [pʰ, e, i]}
+  - {grapheme: "pek", phonemes: [pʰ, ɛ, g]}
+  - {grapheme: "peng", phonemes: [pʰ, ɛ, ng_s]}
+  - {grapheme: "pik", phonemes: [pʰ, i, g]}
+  - {grapheme: "pin", phonemes: [pʰ, i, n_s]}
+  - {grapheme: "ping", phonemes: [pʰ, i, ng_s]}
+  - {grapheme: "pit", phonemes: [pʰ, i, d]}
+  - {grapheme: "piu", phonemes: [pʰ, i, u]}
+  - {grapheme: "po", phonemes: [pʰ, o]}
+  - {grapheme: "poi", phonemes: [pʰ, o, i]}
+  - {grapheme: "pok", phonemes: [pʰ, o, g]}
+  - {grapheme: "pong", phonemes: [pʰ, o, ng_s]}
+  - {grapheme: "pou", phonemes: [pʰ, o, u]}
+  - {grapheme: "pui", phonemes: [pʰ, u, i]}
+  - {grapheme: "puk", phonemes: [pʰ, u, g]}
+  - {grapheme: "pun", phonemes: [pʰ, u, n_s]}
+  - {grapheme: "pung", phonemes: [pʰ, u, ng_s]}
+  - {grapheme: "put", phonemes: [pʰ, u, d]}
+  - {grapheme: "saa", phonemes: [s, a]}
+  - {grapheme: "saai", phonemes: [s, a, i]}
+  - {grapheme: "saak", phonemes: [s, a, g]}
+  - {grapheme: "saam", phonemes: [s, a, m_s]}
+  - {grapheme: "saan", phonemes: [s, a, n_s]}
+  - {grapheme: "saang", phonemes: [s, a, ng_s]}
+  - {grapheme: "saap", phonemes: [s, a, b]}
+  - {grapheme: "saat", phonemes: [s, a, d]}
+  - {grapheme: "saau", phonemes: [s, a, u]}
+  - {grapheme: "sai", phonemes: [s, a, i]}
+  - {grapheme: "sak", phonemes: [s, a, g]}
+  - {grapheme: "sam", phonemes: [s, a, m_s]}
+  - {grapheme: "san", phonemes: [s, a, n_s]}
+  - {grapheme: "sang", phonemes: [s, a, ng_s]}
+  - {grapheme: "sap", phonemes: [s, a, b]}
+  - {grapheme: "sat", phonemes: [s, a, d]}
+  - {grapheme: "sau", phonemes: [s, a, u]}
+  - {grapheme: "se", phonemes: [s, ɛ]}
+  - {grapheme: "sei", phonemes: [s, e, i]}
+  - {grapheme: "sek", phonemes: [s, ɛ, g]}
+  - {grapheme: "seng", phonemes: [s, ɛ, ng_s]}
+  - {grapheme: "seoi", phonemes: [s, ə, i]}
+  - {grapheme: "seon", phonemes: [s, ə, n_s]}
+  - {grapheme: "seot", phonemes: [s, ə, d]}
+  - {grapheme: "si", phonemes: [s, i]}
+  - {grapheme: "sik", phonemes: [s, i, g]}
+  - {grapheme: "sim", phonemes: [s, i, m_s]}
+  - {grapheme: "sin", phonemes: [s, i, n_s]}
+  - {grapheme: "sing", phonemes: [s, i, ng_s]}
+  - {grapheme: "sip", phonemes: [s, i, b]}
+  - {grapheme: "sit", phonemes: [s, i, d]}
+  - {grapheme: "siu", phonemes: [s, i, u]}
+  - {grapheme: "so", phonemes: [s, o]}
+  - {grapheme: "soek", phonemes: [s, ɛ, g]}
+  - {grapheme: "soeng", phonemes: [s, ɛ, ng_s]}
+  - {grapheme: "soi", phonemes: [s, o, i]}
+  - {grapheme: "sok", phonemes: [s, o, g]}
+  - {grapheme: "song", phonemes: [s, o, ng_s]}
+  - {grapheme: "sou", phonemes: [s, o, u]}
+  - {grapheme: "suk", phonemes: [s, u, g]}
+  - {grapheme: "sung", phonemes: [s, u, ng_s]}
+  - {grapheme: "syu", phonemes: [s, y]}
+  - {grapheme: "syun", phonemes: [s, y, n_s]}
+  - {grapheme: "syut", phonemes: [s, y, d]}
+  - {grapheme: "taa", phonemes: [tʰ, a]}
+  - {grapheme: "taai", phonemes: [tʰ, a, i]}
+  - {grapheme: "taam", phonemes: [tʰ, a, m_s]}
+  - {grapheme: "taan", phonemes: [tʰ, a, n_s]}
+  - {grapheme: "taap", phonemes: [tʰ, a, b]}
+  - {grapheme: "taat", phonemes: [tʰ, a, d]}
+  - {grapheme: "tai", phonemes: [tʰ, a, i]}
+  - {grapheme: "tam", phonemes: [tʰ, a, m_s]}
+  - {grapheme: "tan", phonemes: [tʰ, a, n_s]}
+  - {grapheme: "tang", phonemes: [tʰ, a, ng_s]}
+  - {grapheme: "tau", phonemes: [tʰ, a, u]}
+  - {grapheme: "tek", phonemes: [tʰ, ɛ, g]}
+  - {grapheme: "teng", phonemes: [tʰ, ɛ, ng_s]}
+  - {grapheme: "teoi", phonemes: [tʰ, ə, i]}
+  - {grapheme: "teon", phonemes: [tʰ, ə, n_s]}
+  - {grapheme: "tik", phonemes: [tʰ, i, g]}
+  - {grapheme: "tim", phonemes: [tʰ, i, m_s]}
+  - {grapheme: "tin", phonemes: [tʰ, i, n_s]}
+  - {grapheme: "ting", phonemes: [tʰ, i, ng_s]}
+  - {grapheme: "tip", phonemes: [tʰ, i, b]}
+  - {grapheme: "tit", phonemes: [tʰ, i, d]}
+  - {grapheme: "tiu", phonemes: [tʰ, i, u]}
+  - {grapheme: "to", phonemes: [tʰ, o]}
+  - {grapheme: "toe", phonemes: [tʰ, ɛ]}
+  - {grapheme: "toi", phonemes: [tʰ, o, i]}
+  - {grapheme: "tok", phonemes: [tʰ, o, g]}
+  - {grapheme: "tong", phonemes: [tʰ, o, ng_s]}
+  - {grapheme: "tou", phonemes: [tʰ, o, u]}
+  - {grapheme: "tuk", phonemes: [tʰ, u, g]}
+  - {grapheme: "tung", phonemes: [tʰ, u, ng_s]}
+  - {grapheme: "tyun", phonemes: [tʰ, y, n_s]}
+  - {grapheme: "tyut", phonemes: [tʰ, y, d]}
+  - {grapheme: "uk", phonemes: [u, g]}
+  - {grapheme: "ung", phonemes: [u, ng_s]}
+  - {grapheme: "waa", phonemes: [w, a]}
+  - {grapheme: "waai", phonemes: [w, a, i]}
+  - {grapheme: "waak", phonemes: [w, a, g]}
+  - {grapheme: "waan", phonemes: [w, a, n_s]}
+  - {grapheme: "waang", phonemes: [w, a, ng_s]}
+  - {grapheme: "waat", phonemes: [w, a, d]}
+  - {grapheme: "wai", phonemes: [w, a, i]}
+  - {grapheme: "wan", phonemes: [w, a, n_s]}
+  - {grapheme: "wang", phonemes: [w, a, ng_s]}
+  - {grapheme: "wat", phonemes: [w, a, d]}
+  - {grapheme: "wik", phonemes: [w, i, g]}
+  - {grapheme: "wing", phonemes: [w, i, ng_s]}
+  - {grapheme: "wo", phonemes: [w, o]}
+  - {grapheme: "wou", phonemes: [w, o, u]}
+  - {grapheme: "wok", phonemes: [w, o, g]}
+  - {grapheme: "wong", phonemes: [w, o, ng_s]}
+  - {grapheme: "wu", phonemes: [w, u]}
+  - {grapheme: "wui", phonemes: [w, u, i]}
+  - {grapheme: "wun", phonemes: [w, u, n_s]}
+  - {grapheme: "wut", phonemes: [w, u, d]}
+  - {grapheme: "zaa", phonemes: [ts, a]}
+  - {grapheme: "zaai", phonemes: [ts, a, i]}
+  - {grapheme: "zaak", phonemes: [ts, a, g]}
+  - {grapheme: "zaam", phonemes: [ts, a, m_s]}
+  - {grapheme: "zaan", phonemes: [ts, a, n_s]}
+  - {grapheme: "zaang", phonemes: [ts, a, ng_s]}
+  - {grapheme: "zaap", phonemes: [ts, a, b]}
+  - {grapheme: "zaat", phonemes: [ts, a, d]}
+  - {grapheme: "zaau", phonemes: [ts, a, u]}
+  - {grapheme: "zai", phonemes: [ts, a, i]}
+  - {grapheme: "zak", phonemes: [ts, a, g]}
+  - {grapheme: "zam", phonemes: [ts, a, m_s]}
+  - {grapheme: "zan", phonemes: [ts, a, n_s]}
+  - {grapheme: "zang", phonemes: [ts, a, ng_s]}
+  - {grapheme: "zap", phonemes: [ts, a, b]}
+  - {grapheme: "zat", phonemes: [ts, a, d]}
+  - {grapheme: "zau", phonemes: [ts, a, u]}
+  - {grapheme: "ze", phonemes: [ts, ɛ]}
+  - {grapheme: "zek", phonemes: [ts, ɛ, g]}
+  - {grapheme: "zeng", phonemes: [ts, ɛ, ng_s]}
+  - {grapheme: "zeoi", phonemes: [ts, ə, i]}
+  - {grapheme: "zeon", phonemes: [ts, ə, n_s]}
+  - {grapheme: "zeot", phonemes: [ts, ə, d]}
+  - {grapheme: "zi", phonemes: [ts, i]}
+  - {grapheme: "zik", phonemes: [ts, i, g]}
+  - {grapheme: "zim", phonemes: [ts, i, m_s]}
+  - {grapheme: "zin", phonemes: [ts, i, n_s]}
+  - {grapheme: "zing", phonemes: [ts, i, ng_s]}
+  - {grapheme: "zip", phonemes: [ts, i, b]}
+  - {grapheme: "zit", phonemes: [ts, i, d]}
+  - {grapheme: "ziu", phonemes: [ts, i, u]}
+  - {grapheme: "zo", phonemes: [ts, o]}
+  - {grapheme: "zoek", phonemes: [ts, ɛ, g]}
+  - {grapheme: "zoeng", phonemes: [ts, ɛ, ng_s]}
+  - {grapheme: "zoi", phonemes: [ts, o, i]}
+  - {grapheme: "zok", phonemes: [ts, o, g]}
+  - {grapheme: "zong", phonemes: [ts, o, ng_s]}
+  - {grapheme: "zou", phonemes: [ts, o, u]}
+  - {grapheme: "zuk", phonemes: [ts, u, g]}
+  - {grapheme: "zung", phonemes: [ts, u, ng_s]}
+  - {grapheme: "zyu", phonemes: [ts, y]}
+  - {grapheme: "zyun", phonemes: [ts, y, n_s]}
+  - {grapheme: "zyut", phonemes: [ts, y, d]}
+
+symbols:
+  - {symbol: "SP", type: vowel}
+  - {symbol: "AP", type: vowel}
+  - {symbol: "br", type: vowel}
+  - {symbol: "i", type: vowel}
+  - {symbol: "y", type: vowel}
+  - {symbol: "ɪ", type: vowel}
+  - {symbol: "e", type: vowel}
+  - {symbol: "ɛ", type: vowel}
+  - {symbol: "æ", type: vowel}
+  - {symbol: "ɨ", type: vowel}
+  - {symbol: "ə", type: vowel}
+  - {symbol: "ɚ", type: vowel}
+  - {symbol: "ɐ", type: vowel}
+  - {symbol: "a", type: vowel}
+  - {symbol: "ɑ", type: vowel}
+  - {symbol: "ɒ", type: vowel}
+  - {symbol: "ɔ", type: vowel}
+  - {symbol: "o", type: vowel}
+  - {symbol: "ɤ", type: vowel}
+  - {symbol: "ʊ", type: vowel}
+  - {symbol: "u", type: vowel}
+  - {symbol: "ɯ", type: vowel}
+  - {symbol: "p", type: consonant}
+  - {symbol: "pʰ", type: consonant}
+  - {symbol: "b", type: consonant}
+  - {symbol: "t", type: consonant}
+  - {symbol: "tʰ", type: consonant}
+  - {symbol: "d", type: consonant}
+  - {symbol: "k", type: consonant}
+  - {symbol: "kʰ", type: consonant}
+  - {symbol: "g", type: consonant}
+  - {symbol: "ʔ", type: consonant}
+  - {symbol: "ts", type: consonant}
+  - {symbol: "tsʰ", type: consonant}
+  - {symbol: "dz", type: consonant}
+  - {symbol: "tɕ", type: consonant}
+  - {symbol: "tɕʰ", type: consonant}
+  - {symbol: "dʑ", type: consonant}
+  - {symbol: "ʈʂ", type: consonant}
+  - {symbol: "ʈʂʰ", type: consonant}
+  - {symbol: "ɖʐ", type: consonant}
+  - {symbol: "tʃ", type: consonant}
+  - {symbol: "dʒ", type: consonant}
+  - {symbol: "f", type: consonant}
+  - {symbol: "v", type: consonant}
+  - {symbol: "s", type: consonant}
+  - {symbol: "z", type: consonant}
+  - {symbol: "ɕ", type: consonant}
+  - {symbol: "ʑ", type: consonant}
+  - {symbol: "ʂ", type: consonant}
+  - {symbol: "ʐ", type: consonant}
+  - {symbol: "ʃ", type: consonant}
+  - {symbol: "ʒ", type: consonant}
+  - {symbol: "ç", type: consonant}
+  - {symbol: "ɸ", type: consonant}
+  - {symbol: "x", type: consonant}
+  - {symbol: "ɣ", type: consonant}
+  - {symbol: "h", type: consonant}
+  - {symbol: "m", type: consonant}
+  - {symbol: "n", type: consonant}
+  - {symbol: "ɲ", type: consonant}
+  - {symbol: "ŋ", type: consonant}
+  - {symbol: "ɴ", type: consonant}
+  - {symbol: "l", type: consonant}
+  - {symbol: "ɾ", type: consonant}
+  - {symbol: "ɹ", type: consonant}
+  - {symbol: "j", type: semivowel}
+  - {symbol: "w", type: semivowel}
+  - {symbol: "ɥ", type: semivowel}
+  - {symbol: "θ", type: consonant}
+  - {symbol: "n_s", type: consonant}
+  - {symbol: "m_s", type: consonant}
+  - {symbol: "ng_s", type: consonant}
