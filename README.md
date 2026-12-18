@@ -3,4 +3,22 @@
 
 # 支援語言
 
-# 已知限制
+華語、日語
+
+# 推薦音域
+
+低於C5
+
+# 使用條款
+
+CC BY 4.0 *應註記原作者*
+
+# Credit
+語料來源 dataset：[ProjectMeilin/meilin-voicebank](https://github.com/ProjectMeilin/meilin-voicebank)
+- **聲音提供 Voice Provider:** 羅竺 Lo Chu
+- **語料開發 Dataset Developer:** 徵音梅林開發委員會錄音組
+- **角色設計 Designer:** 電腦君
+
+轉換工具：[RVC-Packer-for-OpenUTAU](https://github.com/kkkkjack/RVC-Packer-for-OpenUTAU)
+
+RVC:[Zhiyin_Meilin_RVC](https://huggingface.co/fartingfartXi/Zhiyin_Meilin_RVC)
