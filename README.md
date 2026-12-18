@@ -19,6 +19,8 @@ CC BY 4.0 *應註記原作者*
 - **語料開發 Dataset Developer:** 徵音梅林開發委員會錄音組
 - **角色設計 Designer:** 電腦君
 
-轉換工具：[RVC-Packer-for-OpenUTAU](https://github.com/kkkkjack/RVC-Packer-for-OpenUTAU)
+轉換工具：[RVC-Packer-for-OpenUTAU](https://github.com/BF667/RVC-Packer-for-OpenUTAU)
 
 RVC:[Zhiyin_Meilin_RVC](https://huggingface.co/fartingfartXi/Zhiyin_Meilin_RVC)
+
+本專案的程式碼與華語字典部分由 Claude（Anthropic）協助撰寫。
